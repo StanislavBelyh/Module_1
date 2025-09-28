@@ -1,0 +1,10 @@
+Алексей,111222333444,alexey@example.com
+Мария,555666777888,maria@example.com
+Иван,999888777666,ivan@example.com
+Елена,222333444555,elena@example.com
+Дмитрий,666777888999,dmitriy@example.com
+Ольга,333444555666,olga@example.com
+Павел,777888999000,pavel@example.com
+Анна,444555666777,anna@example.com
+Сергей,888999000111,sergey@example.com
+Ксения,000111222333,ksenia@example.com
